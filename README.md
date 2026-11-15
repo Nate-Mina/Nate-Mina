@@ -18,8 +18,8 @@ https://nate-mina.github.io/DomInNATEly
 
 I design and build custom systems — from bespoke multi-GPU workstations to marine network infrastructure — and lead Pure Computers, where we deliver high-performance hardware, IT infrastructure, and automation solutions. I also create educational content, short-form media, and music.
 
-**Primary contact:** NateMina@gmail.com  
-**Alternate emails:** nate@purecomp.onmicrosoft.com, Nate@PureComp.Net  
+**Primary contact:** Nate@DomInNATEly@gmail.com
+**Alternate emails:** nate@purecomp.onmicrosoft.com, furtheraptitudes@gmail.com
 **Phone:** (585) 484-1764  
 **Website:** https://www.PureComp.Net
 
