@@ -154,7 +154,7 @@ Music and technical work share the same foundation for me: composition, structur
 
 - **Music portfolio:** https://nate-mina.github.io/DomInNATEly
 - **YouTube:** https://www.youtube.com/@DomInNATEly
-- **TikTok:** https://www.tiktok.com/@dom_i_nater
+- **TikTok (@dominnately):** https://www.tiktok.com/@dominnately
 - **Instagram:** https://www.instagram.com/dom.i_nate
 
 ---
@@ -164,11 +164,11 @@ Music and technical work share the same foundation for me: composition, structur
 | Platform | Profile |
 |---|---|
 | GitHub | [Nate-Mina](https://github.com/Nate-Mina) |
-| LinkedIn | [dom-i-nate](https://linkedin.com/in/dom-i-nate) |
+| LinkedIn | [dominnately](https://www.linkedin.com/in/dominnately/) |
 | Website | [PureComp.Net](https://www.PureComp.Net) |
 | Beacons | [Profile Hub](https://beacons.ai/p_c/aboutme) |
 | YouTube | [@DomInNATEly](https://www.youtube.com/@DomInNATEly) |
-| TikTok | [@dom_i_nater](https://www.tiktok.com/@dom_i_nater) |
+| TikTok | [@dominnately](https://www.tiktok.com/@dominnately) |
 | Instagram | [@dom.i_nate](https://www.instagram.com/dom.i_nate) |
 | Threads | [@dom.i_nate](https://www.threads.net/@dom.i_nate) |
 | Facebook | [NateMina](https://www.facebook.com/NateMina) |
