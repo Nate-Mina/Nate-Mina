@@ -93,15 +93,15 @@ At **Pure Computers**, I help organizations and individuals turn complex require
 
 ## Featured Projects
 
-| Project | Summary | Details |
+| Project | Summary | Project link |
 |---|---|---|
-| [Interactive Portfolio / CV](https://nate-mina.github.io/Portfolio-CV) | Personal profile hub with project work, capabilities, and social links | [Live site](https://nate-mina.github.io/Portfolio-CV) · [Source](https://github.com/Nate-Mina/Portfolio-CV) |
-| **Pull House Heat to Pool — ThermalCore v5.0** | Integrated heat recovery and evaporation system for a practical thermal application | [Case study](https://nate-mina.github.io/Portfolio-CV) |
-| **VitalStats Clinical Supplement Matrix** | Analytics and clinical information portal for structured supplement data | [Project page](https://nate-mina.github.io/Portfolio-CV) |
-| **Custom Deep-Learning Workstation** | Multi-GPU, liquid-cooled compute platform engineered for demanding research workloads | [Case study](https://nate-mina.github.io/Portfolio-CV) |
-| **AI-Driven Customer Ingest Pipeline** | Automated classification and ticket routing designed to reduce operational latency | [Case study](https://nate-mina.github.io/Portfolio-CV) |
+| [Interactive Portfolio / CV](https://nate-mina.github.io/Portfolio-CV/#portfolio) | Profile hub, interactive CV, and project portfolio | [Open Portfolio / Works](https://nate-mina.github.io/Portfolio-CV/#portfolio) · [Source](https://github.com/Nate-Mina/Portfolio-CV) |
+| [Pull House Heat to Pool — ThermalCore v5.0](https://nate-mina.github.io/Portfolio-CV/pull-house-heat-to-pool.html) | Interactive heat recovery and evaporation system | [Open ThermalCore project](https://nate-mina.github.io/Portfolio-CV/pull-house-heat-to-pool.html) |
+| [VitalStats Clinical Supplement Matrix](https://nate-mina.github.io/Portfolio-CV/supplement_portal.html) | Clinical supplement analytics and evidence portal | [Open VitalStats portal](https://nate-mina.github.io/Portfolio-CV/supplement_portal.html) |
+| [Custom Deep-Learning Workstation](https://nate-mina.github.io/Portfolio-CV/#cases) | Multi-GPU, liquid-cooled compute platform case study | [View case studies](https://nate-mina.github.io/Portfolio-CV/#cases) |
+| [AI-Driven Customer Ingest Pipeline](https://nate-mina.github.io/Portfolio-CV/#cases) | Automated classification and ticket routing case study | [View case studies](https://nate-mina.github.io/Portfolio-CV/#cases) |
 
-Detailed write-ups, specifications, and additional projects are maintained on the [Portfolio-CV](https://nate-mina.github.io/Portfolio-CV) site.
+The ThermalCore and VitalStats links go directly to their standalone project pages. The workstation and ingest pipeline are presented in the portfolio’s **Case Studies** view. See all live project deployments in [Portfolio / Works](https://nate-mina.github.io/Portfolio-CV/#portfolio).
 
 ---
 
@@ -143,6 +143,8 @@ Detailed write-ups, specifications, and additional projects are maintained on th
 The [Portfolio-CV](https://nate-mina.github.io/Portfolio-CV) is my primary public portfolio. It is built as an interactive React and TypeScript experience and is intended to make my work, capabilities, projects, and contact information easy to explore.
 
 - **Live site:** https://nate-mina.github.io/Portfolio-CV
+- **Portfolio / Works:** https://nate-mina.github.io/Portfolio-CV/#portfolio
+- **Case Studies:** https://nate-mina.github.io/Portfolio-CV/#cases
 - **Source repository:** https://github.com/Nate-Mina/Portfolio-CV
 - **Associated profile hub:** https://beacons.ai/p_c/aboutme
 
@@ -155,7 +157,7 @@ Music and technical work share the same foundation for me: composition, structur
 - **Music portfolio:** https://nate-mina.github.io/DomInNATEly
 - **YouTube:** https://www.youtube.com/@DomInNATEly
 - **TikTok (@dominnately):** https://www.tiktok.com/@dominnately
-- **Instagram:** https://www.instagram.com/DomInNATEly
+- **Instagram (@dominnately):** https://www.instagram.com/dominnately
 
 ---
 
@@ -169,8 +171,8 @@ Music and technical work share the same foundation for me: composition, structur
 | Beacons | [Profile Hub](https://beacons.ai/p_c/aboutme) |
 | YouTube | [@DomInNATEly](https://www.youtube.com/@DomInNATEly) |
 | TikTok | [@dominnately](https://www.tiktok.com/@dominnately) |
-| Instagram | [@DomInNATEly](https://www.instagram.com/dominnately) |
-| Threads | [@DomInNATEly](https://www.threads.net/@dominnately) |
+| Instagram | [@dominnately](https://www.instagram.com/dominnately) |
+| Threads | [@dominnately](https://www.threads.net/@dominnately) |
 | Facebook | [NateMina](https://www.facebook.com/NateMina) |
 | Reddit | [u/DomInNATEly](https://www.reddit.com/user/Dominnately) |
 | Pinterest | [DomInNATEly](https://www.pinterest.com/dominnately) |
