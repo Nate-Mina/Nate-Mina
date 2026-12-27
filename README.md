@@ -1,197 +1,134 @@
 <!-- Personal profile README for Nathaniel (Nate) K. Mina (@DomInNATEly) -->
 
-<div align="left">
-  <img src="https://github.com/user-attachments/assets/356cea10-a442-4a97-8cf8-37e0a701736a" alt="Dominate your fate" width="160" align="left" style="margin-right: 20px;" />
-
-  # Nathaniel (Nate) K. Mina · `@DomInNATEly`
-  **CEO · Mechanical Engineer · Inventor · Polymath · Systems Architect · Educator · Musician**
-
-  Born June 4, 1988 · B.S. Mechanical Engineering (RIT) & Coursera Certifications  
-  Rochester, NY (Henrietta, Pittsford & Charlotte) · Founder & CEO of [Pure Computers](https://www.PureComp.Net)
-
-  <p>
-    <a href="https://nate-mina.github.io/Portfolio-CV"><strong>View Portfolio / CV</strong></a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/Nate-Mina/Portfolio-CV"><strong>Portfolio Source</strong></a>
-    &nbsp;·&nbsp;
-    <a href="https://www.PureComp.Net"><strong>Pure Computers</strong></a>
-    &nbsp;·&nbsp;
-    <a href="https://nate-mina.github.io/DomInNATEly"><strong>Music Portfolio</strong></a>
-  </p>
-</div>
-
-<br clear="left" />
-
----
-
-## About & Polymath Pursuits
-
-My work sits at the intersection of physical engineering, computing infrastructure, applied science, and independent creative production. I am an inventor and open-minded polymath whose specialties span **mechanical engineering, mathematics, statistics, PC and IT infrastructure, pharmacology and health diagnostics, music writing and production, mechanics, physics, and general contracting**.
-
-I enjoy solving problems from the component level all the way through complete operational systems: selecting hardware, engineering thermal and power envelopes, building resilient networks, automating repetitive pipelines, and documenting the result clearly enough for another person to operate or maintain.
-
-I am especially drawn to work that combines:
-
-- **High-performance systems** — low-latency multi-GPU platforms, bespoke workstations, and research rigs
-- **Hardware & thermal engineering** — diagnostics, repair, cooling loops, digital forensics, CAD, and validation
-- **Infrastructure** — server-grade deployments, fiber networks, and marine IT environments
-- **Automation & applied AI** — deterministic enterprise workflows, local LLM toolchains, and spatial computer vision
-- **Technical education & media** — tutorials, walkthroughs, diagrams, written guides, and demonstrations
-- **Creative production** — music composition, digital media, and independent publishing
-
-I also bring an entrepreneurial lens to technical execution. That means weighing maintainability, total cost of ownership, reliability, serviceability, security, and real-world business outcomes—not just whether a prototype works in isolation.
+<table>
+  <tr>
+    <td valign="top" width="180">
+      <img src="https://github.com/user-attachments/assets/356cea10-a442-4a97-8cf8-37e0a701736a" alt="Dominate your fate" width="165" />
+    </td>
+    <td valign="top">
+      <h1>Nathaniel (Nate) K. Mina · <code>@DomInNATEly</code></h1>
+      <p><strong>CEO &amp; Mechanical Engineer</strong></p>
+      <p>
+        B.S. Mechanical Engineering (RIT) &amp; Coursera Certifications · Rochester, NY (Henrietta, Pittsford &amp; Charlotte)<br />
+        Founder &amp; CEO of <a href="https://www.PureComp.Net">Pure Computers</a>
+      </p>
+      <p>
+        <a href="https://nate-mina.github.io/Portfolio-CV"><strong>Portfolio / CV</strong></a> ·
+        <a href="https://github.com/Nate-Mina/Portfolio-CV"><strong>Portfolio Source</strong></a> ·
+        <a href="https://www.PureComp.Net"><strong>Pure Computers</strong></a> ·
+        <a href="https://nate-mina.github.io/DomInNATEly"><strong>Music Portfolio</strong></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Mission & Philosophy
+## Executive Overview
 
-As the CEO and Founder of **[Pure Computers](https://www.PureComp.Net)**, my mission is to demystify technology and turn complex requirements into dependable, long-lived assets. Holding a B.S. in Mechanical Engineering from the Rochester Institute of Technology—alongside interdisciplinary studies and Coursera certifications—I approach IT and software from first principles. I don't just patch symptoms; I architect systems designed to scale, endure, and stay auditable.
+Chief Executive Officer and mechanical engineer operating at the nexus of **bespoke compute architectures, enterprise infrastructure, applied machine intelligence, deterministic automation, and interdisciplinary R&amp;D**. Holding a **B.S. in Mechanical Engineering from the Rochester Institute of Technology (RIT)** complemented by interdisciplinary coursework and Coursera credentials, I synthesize first-principles thermodynamics, power-delivery constraints, network topology, and reproducible documentation into production-grade systems.
+
+As Founder and CEO of **[Pure Computers](https://www.PureComp.Net)**, I advise organizations, research cohorts, and discerning clients on translating ambiguous operational specifications into resilient assets—prioritizing mean time between failures, total cost of ownership, serviceability, cryptographic/operational hygiene, and empirically verifiable throughput over ephemeral prototypes.
 
 ---
 
-## Professional Summary & Career Journey
+## Career &amp; Credentials
 
-| Role / Milestone | Organization | Focus & Impact |
+| Role / Credential | Organization | Scope &amp; Empirical Highlights |
 |---|---|---|
-| **CEO & Founder** | [Pure Computers](https://www.PureComp.Net) | Bespoke workstations, enterprise infrastructure, applied AI integration, diagnostics, and client support |
-| **Network Administrator** | Waveguide Communications | Led teams deploying CAT7, fiber optic fusion splicing, POS systems, digital signage, and Mac mini setups across 5,000+ cabins |
-| **Customer Service Representative** | ADT LLC | High-stakes customer relations and troubleshooting in a call center, transitioning to remote operations during COVID-19 |
-| **B.S. Mechanical Engineering** | Rochester Institute of Technology (RIT) | Core engineering education plus interdisciplinary coursework and Coursera certifications |
+| **CEO &amp; Founder** | [Pure Computers](https://www.PureComp.Net) `(2018–Present)` | Directing strategic architecture, heterogeneous workstation design, enterprise infrastructure, applied AI pipelines, diagnostics, and client advisory |
+| **Network Administrator** | Waveguide Communications `(2012–2017)` | Spearheaded multidisciplinary deployment teams executing CAT7 structured cabling, optical fiber fusion splicing, POS topologies, digital signage, and Mac mini fleets across 5,000+ cabins |
+| **Customer Service Representative** | ADT LLC `(2018–2021)` | Executed high-consequence incident triage and stakeholder resolution in mission-critical operations, transitioning seamlessly to distributed remote workflows during COVID-19 |
+| **B.S. Mechanical Engineering** | Rochester Institute of Technology (RIT) `(2007–2012)` | Foundational continuum mechanics, heat transfer, and design methodology augmented by interdisciplinary inquiry and Coursera certifications |
 
 ---
 
-## What I Build & Research
+## Systems Engineering &amp; Research Agenda
 
-### Systems Engineering & Hardware Architecture
-- Bespoke workstation and server architecture for compute-heavy, rendering, and research workloads
-- Multi-GPU compatibility analysis, power budgeting, and thermal planning
-- Liquid-cooled system design, loop validation, and heat-transfer modeling
-- Component-level diagnostics, board/system troubleshooting, and repair
-- Data recovery and digital forensics workflows
-- Performance tuning, stress testing, and operational runbooks
+### Compute Topologies &amp; Thermal-Fluid Architecture
+- Architecting heterogeneous workstations and server nodes calibrated for stochastic simulation, rendering, and tensor workloads
+- Multi-GPU PCIe/NVLink compatibility synthesis, transient power-envelope budgeting, and conjugate thermal management
+- Closed-loop liquid-cooling topologies, hydraulic impedance validation, and convective/conductive heat-transfer modeling
+- Component-level fault isolation, board-level remediation, non-destructive data recovery, and digital forensics
+- Telemetry-driven characterization, burn-in stress regimes, and auditable standard operating procedures
 
-### Networking, Infrastructure & Automation
-- Enterprise and server-grade network design and lifecycle modernization
-- Marine IT and maritime infrastructure planning (including multi-cabin deployments)
-- Fiber-optic network planning, fusion-splicing coordination, and structured cabling
-- End-to-end troubleshooting across hardware, operating systems, and routed networks
-- Microsoft Power Automate workflows, API integrations, and deterministic process automation
-- LLM-assisted classification, ingestion, summarization, and human-in-the-loop routing pipelines
-
-### Featured Engineering & AI Initiatives
-- **Computer Vision Behavioral Detection Framework:** Spatial tracking and camera-feed analytics engineered for retail loss prevention
-- **ThermalCore:** Liquid-to-liquid heat recovery architecture integrating residential air conditioning with swimming pool heating
-- **Technical Tooling Stack:** Hyper-V, VirtualBox, Docker, Linux, Bash, PowerShell, JavaScript, TypeScript, HTML, CSS, React, Vite, Angular, and Python (`pip`, `venv`, `uv`, Anaconda/Miniconda, JupyterLab), plus SolidWorks and AutoCAD workflows
-
-### Operating Principles
-- Build for reliability and serviceability, not just peak benchmark numbers
-- Measure bottlenecks before optimizing
-- Prefer documented, repeatable, auditable processes
-- Automate where friction is real; preserve human oversight where safety or quality is critical
-- Communicate trade-offs plainly to both technical and non-technical stakeholders
+### Distributed Infrastructure, Cybernetics &amp; Applied AI
+- Enterprise, datacenter-adjacent, and maritime network synthesis across high-density multi-cabin installations
+- Optical-backbone planning, fusion-splice QA coordination, and fault-tolerant Layer 2/3 segmentation
+- Cross-stack root-cause analysis spanning silicon, hypervisors, kernels, and routed overlays
+- Microsoft Power Automate orchestration, schema-validated API bridges, and deterministic ingestion state machines
+- Sovereign/local LLM deployment, adversarial hardening, and human-in-the-loop governance
+- **Computer Vision Behavioral Detection Framework:** Spatiotemporal tracking and multi-stream heuristics engineered for retail shrinkage mitigation
+- **ThermalCore:** Exergy-conscious liquid-to-liquid heat-recovery apparatus coupling vapor-compression HVAC rejection with hydronic pool conditioning
 
 ---
 
-## Science, Governance, Botany & Lifestyle
+## Technical Apparatus &amp; Competencies
 
-### Science & Institutional Design
-- **Theoretical physics & mathematics:** Quantum mechanics, special relativity, Fourier transforms, and Stokes' Theorem
-- **Institutional design:** Conceptualized and drafted a governance proposal for a **Tri-Presidential System** featuring a presidential triumvirate paired with a direct public veto mechanism
-
-### Botany & Controlled-Environment Agriculture
-- Botanical propagation including **air layering apple trees** and rooting indoor plant cuttings
-- Designing and building **Nutrient Film Technique (NFT)** hydroponic systems for controlled-environment cultivation
-
-### Creative Projects & Music (`@DomInNATEly`)
-- Music shares the same bones as engineering for me: structure, acoustics, iteration, and craft
-- Writing and producing under **DomInNATEly** across **alternative metal, rap-rock, Midwest emo, neo-soul, hard rock, hip-hop, and indie rock** (drawing inspiration from artists such as 10 Years, Weedeater, Electric Wizard, Death Cab for Cutie, and Ren)
-- Ongoing long-form writing including a personal autobiography and satirical biography work
-
-### Fitness, Sports & Lifestyle
-- Bodybuilding, strength & fitness training, martial arts, and tennis
-- Following pro sports: **Buffalo Bills**, **Buffalo Sabres**, and **Pittsburgh Steelers**
-- Leisure & recharge: walking along the Genesee River, playing billiards at pool halls, outdoor music festivals and indoor concerts, and multi-monitor PC gaming
+- **Languages &amp; Scripting:** TypeScript, JavaScript, Python (`pip`, `venv`, `uv`, Anaconda/Miniconda, JupyterLab), HTML5, CSS3, POSIX Bash, PowerShell
+- **Frameworks, Virtualization &amp; Runtime:** React, Vite, Angular, OCI/Docker containers, Hyper-V, VirtualBox, Linux
+- **CAD, CAE &amp; Thermo-Mechanics:** SolidWorks, AutoCAD, finite-element analysis (FEA) workflows, thermal-fluid network modeling
+- **AI &amp; Workflow Automation:** OpenAI APIs, quantized/local LLM toolchains, structured prompting, Microsoft Power Automate, ETL/ELT synthesis
+- **Organizational &amp; Analytical Methods:** Portfolio governance, technical stakeholder translation, epistemic risk framing, 5 Whys causal trees, value-stream mapping
 
 ---
 
-## Family & Roots
+## Selected Deployments &amp; Case Studies
 
-- **Parents:** Kathie Joy Eberhardt and Karmy Ramses Mina
-- **Siblings:** Rebecca Mina (sister); Susan Mina and Jennifer Moorhead (half-sisters); David Mina (half-brother)
-- **Daughter:** Julliana Mina (born March 2, 2019)
-- **In memory:** Leonidas — my favorite dog, who saved my life
-
----
-
-## Featured Projects
-
-| Project | Summary | Links |
+| Artifact | Monograph / Functional Scope | References |
 |---|---|---|
-| [Interactive Portfolio / CV](https://nate-mina.github.io/Portfolio-CV/#portfolio) | Profile hub, interactive CV, link-in-bio, and project archive | [Open Portfolio](https://nate-mina.github.io/Portfolio-CV/#portfolio) · [Source](https://github.com/Nate-Mina/Portfolio-CV) |
-| [Pull House Heat to Pool — ThermalCore v5.0](https://nate-mina.github.io/Portfolio-CV/pull-house-heat-to-pool.html) | Interactive heat recovery and evaporation simulation | [Open Project](https://nate-mina.github.io/Portfolio-CV/pull-house-heat-to-pool.html) |
-| [VitalStats Clinical Supplement Matrix](https://nate-mina.github.io/Portfolio-CV/supplement_portal.html) | Clinical supplement analytics and evidence portal | [Open Portal](https://nate-mina.github.io/Portfolio-CV/supplement_portal.html) |
-| [Custom Deep-Learning Workstation](https://nate-mina.github.io/Portfolio-CV/#cases) | Liquid-cooled, multi-GPU compute platform case study | [Case Studies](https://nate-mina.github.io/Portfolio-CV/#cases) |
-| [AI-Driven Customer Ingest Pipeline](https://nate-mina.github.io/Portfolio-CV/#cases) | Automated classification and ticket-routing case study | [Case Studies](https://nate-mina.github.io/Portfolio-CV/#cases) |
+| [Interactive Portfolio / CV](https://nate-mina.github.io/Portfolio-CV/#portfolio) | React/TypeScript curriculum vitae, telemetry index, and longitudinal case archive | [Portal](https://nate-mina.github.io/Portfolio-CV/#portfolio) · [Repository](https://github.com/Nate-Mina/Portfolio-CV) |
+| [ThermalCore v5.0](https://nate-mina.github.io/Portfolio-CV/pull-house-heat-to-pool.html) | Coupled HVAC heat-rejection, enthalpy recovery, and evaporation simulator | [Simulation](https://nate-mina.github.io/Portfolio-CV/pull-house-heat-to-pool.html) |
+| [VitalStats Clinical Supplement Matrix](https://nate-mina.github.io/Portfolio-CV/supplement_portal.html) | Evidence-indexed pharmacological and nutraceutical synthesis portal | [Matrix](https://nate-mina.github.io/Portfolio-CV/supplement_portal.html) |
+| [Custom Deep-Learning Workstation](https://nate-mina.github.io/Portfolio-CV/#cases) | Liquid-cooled, multi-GPU compute dossier and thermal-acoustic trade study | [Dossiers](https://nate-mina.github.io/Portfolio-CV/#cases) |
+| [AI-Driven Customer Ingest Pipeline](https://nate-mina.github.io/Portfolio-CV/#cases) | Probabilistic classification, provenance logging, and deterministic dispatch architecture | [Dossiers](https://nate-mina.github.io/Portfolio-CV/#cases) |
 
 ---
 
-## Featured Repositories
+## Pinned Repositories
 
-Pinned repositories from [github.com/Nate-Mina](https://github.com/Nate-Mina):
-
-- 🔹 **[Portfolio-CV](https://github.com/Nate-Mina/Portfolio-CV)** (`TypeScript`) — Nathaniel Mina's interactive Portfolio/link in bio/CV/resume
-- 🔹 **[DomInNATEly](https://github.com/Nate-Mina/DomInNATEly)** (`TypeScript`) — DomInNATEly's Music
-- 🔹 **[E.MUSK-AUTOBIO-PARODY](https://github.com/Nate-Mina/E.MUSK-AUTOBIO-PARODY)** (`TypeScript`) — MR.MUSK AUTOBIO PARODY
-- 🔹 **[Polymath](https://github.com/Nate-Mina/Polymath)** (`TypeScript`) — A calibrated psychometric and technical assessment evaluating analytical reasoning across 15 technical university degree fields and 5 classical non-technical disciplines
-- 🔹 **[Polymath-Odds](https://github.com/Nate-Mina/Polymath-Odds)** (`HTML`) — An interactive educational website exploring polymathy: what it means to master multiple disciplines, how rare it may be, and how historical barriers have affected who is recognized
-- 🔹 **[Hearsay-Heresy](https://github.com/Nate-Mina/Hearsay-Heresy)** (`Kotlin`) — Hearsay Heresy Android funny absurdities
+- 🔹 **[Portfolio-CV](https://github.com/Nate-Mina/Portfolio-CV)** (`TypeScript`) — Interactive curriculum vitae, canonical link graph, and engineering monograph hub
+- 🔹 **[DomInNATEly](https://github.com/Nate-Mina/DomInNATEly)** (`TypeScript`) — Discography archive, acoustic experiments, and multimedia publishing platform
+- 🔹 **[Polymath](https://github.com/Nate-Mina/Polymath)** (`TypeScript`) — Psychometrically calibrated diagnostic instrument probing cross-domain analytical transfer across 15 STEM curricula and 5 classical humanities
+- 🔹 **[Polymath-Odds](https://github.com/Nate-Mina/Polymath-Odds)** (`HTML`) — Quantitative and historiographical exposition on polymathic rarity, selection bias, and institutional recognition lag
 
 ---
 
-## Links & Connect
+## Polymathic Inquiry &amp; Extracurricular Praxis
+
+My intellectual aperture encompasses mechanical engineering, formal mathematics, inferential statistics, systems administration, pharmacology and clinical diagnostics, kinematics, theoretical physics, structural contracting, and sonic composition.
+
+- **Mathematical Physics &amp; Constitutional Design:** Sustained engagement with quantum formalism, special relativity, harmonic/Fourier analysis, and Stokes' theorem; authored a formal institutional white paper proposing a **Tri-Presidential System** integrating executive collegiality with an explicit plebiscitary veto.
+- **Controlled-Environment Botany:** Vegetative propagation via *Malus* air layering and adventitious rooting, paired with **Nutrient Film Technique (NFT)** hydroponic manifolds for closed-loop cultivation.
+- **Sonic Composition &amp; Poetics (`@DomInNATEly`):** Multi-timbral production traversing alternative metal, rap-rock, Midwest emo, neo-soul, hard rock, hip-hop, and indie rock (drawing timbre and structural lineage from 10 Years, Weedeater, Electric Wizard, Death Cab for Cutie, and Ren).
+- **Somatic Discipline, Athletics &amp; Culture:** Hypertrophy training, combative arts, and tennis; longitudinal patronage of the Buffalo Bills, Buffalo Sabres, and Pittsburgh Steelers; Genesee River ambulation, cue sports, live festivals, and multi-display simulation rigs.
+- **Lineage &amp; Memorial:** Parents Kathie Joy Eberhardt &amp; Karmy Ramses Mina; siblings Rebecca Mina, Susan Mina, Jennifer Moorhead, and David Mina; daughter Julliana Mina. In enduring memory of **Leonidas**, whose vigilance altered my trajectory.
+
+---
+
+## Correspondence &amp; Digital Footprint
 
 <p>
   <a href="https://www.linkedin.com/in/DomInNATEly">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://www.PureComp.Net">
-    <img src="https://img.shields.io/badge/Website-PureComp.Net-blue?style=for-the-badge&logo=GoogleChrome&logoColor=white" alt="Website"/>
-  </a>
-  <a href="mailto:nate@purecomp.onmicrosoft.com">
-    <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/PureComp.Net-blue?style=for-the-badge&amp;logo=GoogleChrome&amp;logoColor=white" alt="Website" />
   </a>
   <a href="https://nate-mina.github.io/Portfolio-CV">
-    <img src="https://img.shields.io/badge/Portfolio-CV-brightgreen?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/Portfolio-CV-brightgreen?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://beacons.ai/p_c/aboutme">
-    <img src="https://img.shields.io/badge/All_Links-Beacons-black?style=for-the-badge&logo=beacon&logoColor=white" alt="Beacons"/>
+    <img src="https://img.shields.io/badge/Beacons-black?style=for-the-badge&amp;logo=beacon&amp;logoColor=white" alt="Beacons" />
   </a>
 </p>
 
-| Platform | Handle / URL |
-|---|---|
-| GitHub | [Nate-Mina](https://github.com/Nate-Mina) |
-| LinkedIn | [DomInNATEly](https://www.linkedin.com/in/DomInNATEly) |
-| Business Website | [PureComp.Net](https://www.PureComp.Net) |
-| Portfolio / CV | [nate-mina.github.io/Portfolio-CV](https://nate-mina.github.io/Portfolio-CV) |
-| Music Portfolio | [nate-mina.github.io/DomInNATEly](https://nate-mina.github.io/DomInNATEly) |
-| Profile Hub | [beacons.ai/p_c/aboutme](https://beacons.ai/p_c/aboutme) |
-| YouTube | [@DomInNATEly](https://www.youtube.com/@DomInNATEly) |
-| TikTok | [@DomInNATEly](https://www.tiktok.com/@DomInNATEly) |
-| Instagram | [@DomInNATEly](https://www.instagram.com/@DomInNATEly) |
-| Threads | [@DomInNATEly](https://www.threads.net/@DomInNATEly) |
-| Facebook | [NateMina](https://www.facebook.com/NateMina) |
-| Facebook Music | [@DomInNATEly](https://www.facebook.com/DomInNATEly) |
+- **Electronic Mail:** `nate@purecomp.onmicrosoft.com` · `furtheraptitudes@gmail.com`
+- **Telephony:** [(585) 484-1764](tel:+15854841764)
+- **Channels (`@DomInNATEly`):** [YouTube](https://www.youtube.com/@DomInNATEly) · [TikTok](https://www.tiktok.com/@DomInNATEly) · [Instagram](https://www.instagram.com/@DomInNATEly) · [Threads](https://www.threads.net/@DomInNATEly) · [Facebook](https://www.facebook.com/NateMina)
 
-### Contact
-
-- **Primary email:** `nate@purecomp.onmicrosoft.com`
-- **Alternate email:** `furtheraptitudes@gmail.com`
-- **Phone:** [(585) 484-1764](tel:+15854841764)
-- **Portfolio & intake:** [nate-mina.github.io/Portfolio-CV](https://nate-mina.github.io/Portfolio-CV)
-
-For project inquiries, include a short overview of the objective, target environment, technical constraints, timeline, and expected outcome so I can scope a practical starting point.
+For advisory mandates, R&amp;D collaborations, or executive engagements, please stipulate the problem statement, target topology, boundary constraints, schedule, and acceptance criteria.
 
 ---
 
-<p align="center"><strong>Learn. Build. Automate. Teach. Create.</strong></p>
+<p align="center"><strong>Synthesize. Engineer. Automate. Explicate. Compose.</strong></p>
