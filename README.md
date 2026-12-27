@@ -137,9 +137,14 @@ As the CEO and Founder of **[Pure Computers](https://www.PureComp.Net)**, my mis
 
 ## Featured Repositories
 
-- 🔹 **[Portfolio-CV](https://github.com/Nate-Mina/Portfolio-CV)** — Interactive React/TypeScript portfolio, CV, and project showcase
-- 🔹 **[PC-next](https://github.com/Nate-Mina/PC-next)** — Hardware, infrastructure, and Pure Computers tooling
-- Browse the full catalog at [github.com/Nate-Mina](https://github.com/Nate-Mina)
+Pinned repositories from [github.com/Nate-Mina](https://github.com/Nate-Mina):
+
+- 🔹 **[Portfolio-CV](https://github.com/Nate-Mina/Portfolio-CV)** (`TypeScript`) — Nathaniel Mina's interactive Portfolio/link in bio/CV/resume
+- 🔹 **[DomInNATEly](https://github.com/Nate-Mina/DomInNATEly)** (`TypeScript`) — DomInNATEly's Music
+- 🔹 **[E.MUSK-AUTOBIO-PARODY](https://github.com/Nate-Mina/E.MUSK-AUTOBIO-PARODY)** (`TypeScript`) — MR.MUSK AUTOBIO PARODY
+- 🔹 **[Polymath](https://github.com/Nate-Mina/Polymath)** (`TypeScript`) — A calibrated psychometric and technical assessment evaluating analytical reasoning across 15 technical university degree fields and 5 classical non-technical disciplines
+- 🔹 **[Polymath-Odds](https://github.com/Nate-Mina/Polymath-Odds)** (`HTML`) — An interactive educational website exploring polymathy: what it means to master multiple disciplines, how rare it may be, and how historical barriers have affected who is recognized
+- 🔹 **[Hearsay-Heresy](https://github.com/Nate-Mina/Hearsay-Heresy)** (`Kotlin`) — Hearsay Heresy Android funny absurdities
 
 ---
 
