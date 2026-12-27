@@ -1,212 +1,191 @@
-<!-- Personal profile README for Nathaniel (Nate) K. Mina -->
+<!-- Personal profile README for Nathaniel (Nate) K. Mina (@DomInNATEly) -->
 
-# Nathaniel (Nate) K. Mina
+<div align="left">
+  <img src="https://github.com/user-attachments/assets/356cea10-a442-4a97-8cf8-37e0a701736a" alt="Dominate your fate" width="160" align="left" style="margin-right: 20px;" />
 
-**CEO · Mechanical Engineer · Systems Architect · Educator · Content Creator · Musician**
+  # Nathaniel (Nate) K. Mina · `@DomInNATEly`
+  **CEO · Mechanical Engineer · Inventor · Polymath · Systems Architect · Educator · Musician**
 
-I am a lifelong learner and hands-on builder working across **custom computer hardware, enterprise infrastructure, mechanical engineering, automation, applied AI, education, and music**.
+  Born June 4, 1988 · B.S. Mechanical Engineering (RIT) & Coursera Certifications  
+  Rochester, NY (Henrietta, Pittsford & Charlotte) · Founder & CEO of [Pure Computers](https://www.PureComp.Net)
 
-I lead **Pure Computers** and design practical systems for demanding workloads: multi-GPU workstations, liquid-cooled computing platforms, marine and enterprise networks, deterministic automation workflows, and local AI deployments.
+  <p>
+    <a href="https://nate-mina.github.io/Portfolio-CV"><strong>View Portfolio / CV</strong></a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/Nate-Mina/Portfolio-CV"><strong>Portfolio Source</strong></a>
+    &nbsp;·&nbsp;
+    <a href="https://www.PureComp.Net"><strong>Pure Computers</strong></a>
+    &nbsp;·&nbsp;
+    <a href="https://nate-mina.github.io/DomInNATEly"><strong>Music Portfolio</strong></a>
+  </p>
+</div>
 
-<p align="left">
-  <a href="https://nate-mina.github.io/Portfolio-CV"><strong>View Portfolio / CV</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Nate-Mina/Portfolio-CV"><strong>Portfolio Source</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.PureComp.Net"><strong>Pure Computers</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://nate-mina.github.io/DomInNATEly"><strong>Music Portfolio</strong></a>
-</p>
+<br clear="left" />
 
 ---
 
-## About
+## About & Polymath Pursuits
 
-My work sits at the intersection of physical engineering and digital infrastructure. I enjoy solving problems from the component level through the complete system: selecting hardware, designing cooling and power, building resilient networks, implementing automation, and documenting the result clearly enough for another person to operate or maintain.
+My work sits at the intersection of physical engineering, computing infrastructure, applied science, and independent creative production. I am an inventor and open-minded polymath whose specialties span **mechanical engineering, mathematics, statistics, PC and IT infrastructure, pharmacology and health diagnostics, music writing and production, mechanics, physics, and general contracting**.
 
-I am especially interested in work that combines:
+I enjoy solving problems from the component level all the way through complete operational systems: selecting hardware, engineering thermal and power envelopes, building resilient networks, automating repetitive pipelines, and documenting the result clearly enough for another person to operate or maintain.
 
-- **High-performance systems** — low-latency multi-GPU platforms and research workstations
-- **Hardware engineering** — diagnostics, repair, cooling systems, forensics, CAD, and validation
+I am especially drawn to work that combines:
+
+- **High-performance systems** — low-latency multi-GPU platforms, bespoke workstations, and research rigs
+- **Hardware & thermal engineering** — diagnostics, repair, cooling loops, digital forensics, CAD, and validation
 - **Infrastructure** — server-grade deployments, fiber networks, and marine IT environments
-- **Automation** — deterministic enterprise workflows and practical AI-assisted operations
-- **Technical education** — tutorials, walkthroughs, diagrams, guides, and demonstrations
-- **Creative work** — music, digital media, and independent content production
+- **Automation & applied AI** — deterministic enterprise workflows, local LLM toolchains, and spatial computer vision
+- **Technical education & media** — tutorials, walkthroughs, diagrams, written guides, and demonstrations
+- **Creative production** — music composition, digital media, and independent publishing
 
-I also bring an entrepreneurial perspective to technical projects. That means considering maintainability, user experience, total cost, reliability, serviceability, and the business problem—not only whether a design works in isolation.
-
----
-
-## Professional Summary
-
-| | |
-|---|---|
-| **Role** | CEO & Mechanical Engineer |
-| **Specialties** | Marine IT infrastructure, fiber networking, systems architecture |
-| **Company** | [Pure Computers](https://www.PureComp.Net) |
-| **Location** | Pittsford & Rochester, New York |
-| **Primary focus** | Bespoke systems, enterprise infrastructure, applied AI, and technical education |
-
-At **Pure Computers**, I help organizations and individuals turn complex requirements into dependable technology systems. Projects range from custom performance workstations and repair engagements to full network planning and deployment.
+I also bring an entrepreneurial lens to technical execution. That means weighing maintainability, total cost of ownership, reliability, serviceability, security, and real-world business outcomes—not just whether a prototype works in isolation.
 
 ---
 
-## What I Build
+## Mission & Philosophy
+
+As the CEO and Founder of **[Pure Computers](https://www.PureComp.Net)**, my mission is to demystify technology and turn complex requirements into dependable, long-lived assets. Holding a B.S. in Mechanical Engineering from the Rochester Institute of Technology—alongside interdisciplinary studies and Coursera certifications—I approach IT and software from first principles. I don't just patch symptoms; I architect systems designed to scale, endure, and stay auditable.
+
+---
+
+## Professional Summary & Career Journey
+
+| Role / Milestone | Organization | Focus & Impact |
+|---|---|---|
+| **CEO & Founder** | [Pure Computers](https://www.PureComp.Net) | Bespoke workstations, enterprise infrastructure, applied AI integration, diagnostics, and client support |
+| **Network Administrator** | Waveguide Communications | Led teams deploying CAT7, fiber optic fusion splicing, POS systems, digital signage, and Mac mini setups across 5,000+ cabins |
+| **Customer Service Representative** | ADT LLC | High-stakes customer relations and troubleshooting in a call center, transitioning to remote operations during COVID-19 |
+| **B.S. Mechanical Engineering** | Rochester Institute of Technology (RIT) | Core engineering education plus interdisciplinary coursework and Coursera certifications |
+
+---
+
+## What I Build & Research
 
 ### Systems Engineering & Hardware Architecture
-
-- Bespoke workstation and server design for compute-intensive workloads
-- Multi-GPU configuration, compatibility analysis, and thermal planning
-- Liquid-cooled system architecture and thermal validation
-- Component-level diagnostics, troubleshooting, and repair
+- Bespoke workstation and server architecture for compute-heavy, rendering, and research workloads
+- Multi-GPU compatibility analysis, power budgeting, and thermal planning
+- Liquid-cooled system design, loop validation, and heat-transfer modeling
+- Component-level diagnostics, board/system troubleshooting, and repair
 - Data recovery and digital forensics workflows
-- Performance tuning and system documentation
-- Custom solutions for engineering, research, rendering, and machine learning
+- Performance tuning, stress testing, and operational runbooks
 
-### Networking & Infrastructure
+### Networking, Infrastructure & Automation
+- Enterprise and server-grade network design and lifecycle modernization
+- Marine IT and maritime infrastructure planning (including multi-cabin deployments)
+- Fiber-optic network planning, fusion-splicing coordination, and structured cabling
+- End-to-end troubleshooting across hardware, operating systems, and routed networks
+- Microsoft Power Automate workflows, API integrations, and deterministic process automation
+- LLM-assisted classification, ingestion, summarization, and human-in-the-loop routing pipelines
 
-- Enterprise and server-grade network design
-- Marine IT and maritime infrastructure planning
-- Fiber-network planning and deployment
-- Secure, maintainable network architecture
-- Infrastructure modernization and equipment lifecycle planning
-- End-to-end troubleshooting across hardware, operating systems, and networks
+### Featured Engineering & AI Initiatives
+- **Computer Vision Behavioral Detection Framework:** Spatial tracking and camera-feed analytics engineered for retail loss prevention
+- **ThermalCore:** Liquid-to-liquid heat recovery architecture integrating residential air conditioning with swimming pool heating
+- **Technical Tooling Stack:** Hyper-V, VirtualBox, Docker, Linux, Bash, PowerShell, JavaScript, TypeScript, HTML, CSS, React, Vite, Angular, and Python (`pip`, `venv`, `uv`, Anaconda/Miniconda, JupyterLab), plus SolidWorks and AutoCAD workflows
 
-### Automation & Applied AI
+### Operating Principles
+- Build for reliability and serviceability, not just peak benchmark numbers
+- Measure bottlenecks before optimizing
+- Prefer documented, repeatable, auditable processes
+- Automate where friction is real; preserve human oversight where safety or quality is critical
+- Communicate trade-offs plainly to both technical and non-technical stakeholders
 
-- Microsoft Power Automate workflows and enterprise process automation
-- LLM-assisted classification, summarization, and customer support workflows
-- Local LLM deployment and hardening considerations
-- AI ingestion, transformation, and routing pipelines
-- Human-in-the-loop review and deterministic process design
-- Practical automation focused on measurable latency and workload reduction
+---
 
-### Education, Media & Documentation
+## Science, Governance, Botany & Lifestyle
 
-- Technical video walkthroughs and demonstrations
-- Written guides for hardware, software, networking, and AI topics
-- System diagrams and project documentation
-- Product, engineering, and process case studies
-- Practical explanations designed for both technical and non-technical audiences
+### Science & Institutional Design
+- **Theoretical physics & mathematics:** Quantum mechanics, special relativity, Fourier transforms, and Stokes' Theorem
+- **Institutional design:** Conceptualized and drafted a governance proposal for a **Tri-Presidential System** featuring a presidential triumvirate paired with a direct public veto mechanism
+
+### Botany & Controlled-Environment Agriculture
+- Botanical propagation including **air layering apple trees** and rooting indoor plant cuttings
+- Designing and building **Nutrient Film Technique (NFT)** hydroponic systems for controlled-environment cultivation
+
+### Creative Projects & Music (`@DomInNATEly`)
+- Music shares the same bones as engineering for me: structure, acoustics, iteration, and craft
+- Writing and producing under **DomInNATEly** across **alternative metal, rap-rock, Midwest emo, neo-soul, hard rock, hip-hop, and indie rock** (drawing inspiration from artists such as 10 Years, Weedeater, Electric Wizard, Death Cab for Cutie, and Ren)
+- Ongoing long-form writing including a personal autobiography and satirical biography work
+
+### Fitness, Sports & Lifestyle
+- Bodybuilding, strength & fitness training, martial arts, and tennis
+- Following pro sports: **Buffalo Bills**, **Buffalo Sabres**, and **Pittsburgh Steelers**
+- Leisure & recharge: walking along the Genesee River, playing billiards at pool halls, outdoor music festivals and indoor concerts, and multi-monitor PC gaming
+
+---
+
+## Family & Roots
+
+- **Parents:** Kathie Joy Eberhardt and Karmy Ramses Mina
+- **Siblings:** Rebecca Mina (sister); Susan Mina and Jennifer Moorhead (half-sisters); David Mina (half-brother)
+- **Daughter:** Julliana Mina (born March 2, 2019)
+- **In memory:** Leonidas — my favorite dog, who saved my life
 
 ---
 
 ## Featured Projects
 
-| Project | Summary | Project link |
+| Project | Summary | Links |
 |---|---|---|
-| [Interactive Portfolio / CV](https://nate-mina.github.io/Portfolio-CV/#portfolio) | Profile hub, interactive CV, and project portfolio | [Open Portfolio / Works](https://nate-mina.github.io/Portfolio-CV/#portfolio) · [Source](https://github.com/Nate-Mina/Portfolio-CV) |
-| [Pull House Heat to Pool — ThermalCore v5.0](https://nate-mina.github.io/Portfolio-CV/pull-house-heat-to-pool.html) | Interactive heat recovery and evaporation system | [Open ThermalCore project](https://nate-mina.github.io/Portfolio-CV/pull-house-heat-to-pool.html) |
-| [VitalStats Clinical Supplement Matrix](https://nate-mina.github.io/Portfolio-CV/supplement_portal.html) | Clinical supplement analytics and evidence portal | [Open VitalStats portal](https://nate-mina.github.io/Portfolio-CV/supplement_portal.html) |
-| [Custom Deep-Learning Workstation](https://nate-mina.github.io/Portfolio-CV/#cases) | Multi-GPU, liquid-cooled compute platform case study | [View case studies](https://nate-mina.github.io/Portfolio-CV/#cases) |
-| [AI-Driven Customer Ingest Pipeline](https://nate-mina.github.io/Portfolio-CV/#cases) | Automated classification and ticket routing case study | [View case studies](https://nate-mina.github.io/Portfolio-CV/#cases) |
-
-The ThermalCore and VitalStats links go directly to their standalone project pages. The workstation and ingest pipeline are presented in the portfolio’s **Case Studies** view. See all live project deployments in [Portfolio / Works](https://nate-mina.github.io/Portfolio-CV/#portfolio).
+| [Interactive Portfolio / CV](https://nate-mina.github.io/Portfolio-CV/#portfolio) | Profile hub, interactive CV, link-in-bio, and project archive | [Open Portfolio](https://nate-mina.github.io/Portfolio-CV/#portfolio) · [Source](https://github.com/Nate-Mina/Portfolio-CV) |
+| [Pull House Heat to Pool — ThermalCore v5.0](https://nate-mina.github.io/Portfolio-CV/pull-house-heat-to-pool.html) | Interactive heat recovery and evaporation simulation | [Open Project](https://nate-mina.github.io/Portfolio-CV/pull-house-heat-to-pool.html) |
+| [VitalStats Clinical Supplement Matrix](https://nate-mina.github.io/Portfolio-CV/supplement_portal.html) | Clinical supplement analytics and evidence portal | [Open Portal](https://nate-mina.github.io/Portfolio-CV/supplement_portal.html) |
+| [Custom Deep-Learning Workstation](https://nate-mina.github.io/Portfolio-CV/#cases) | Liquid-cooled, multi-GPU compute platform case study | [Case Studies](https://nate-mina.github.io/Portfolio-CV/#cases) |
+| [AI-Driven Customer Ingest Pipeline](https://nate-mina.github.io/Portfolio-CV/#cases) | Automated classification and ticket-routing case study | [Case Studies](https://nate-mina.github.io/Portfolio-CV/#cases) |
 
 ---
 
-## Technical Toolkit
+## Featured Repositories
 
-### Languages & Development
-
-- **Languages:** TypeScript, JavaScript, Python, HTML, CSS
-- **Frameworks:** React, Vite
-- **Web development:** Responsive interfaces, static portfolios, and interactive applications
-- **Automation:** Microsoft Power Automate, scripts, APIs, and workflow integrations
-- **AI:** OpenAI APIs, local LLM toolchains, prompt engineering, and pipeline design
-
-### Engineering & Infrastructure
-
-- SolidWorks
-- AutoCAD
-- FEA-oriented workflows
-- Computer-aided design and manufacturing tools
-- Thermal and liquid-cooling analysis
-- Server-grade hardware and multi-GPU platforms
-- Network infrastructure and fiber deployments
-- Diagnostic and forensics tooling
-
-### Operating Principles
-
-- Build for reliability, not only for benchmark results
-- Design with maintainability and serviceability in mind
-- Measure before optimizing
-- Prefer documented, repeatable processes
-- Add automation where it removes real operational friction
-- Keep human oversight where quality or safety matters
-- Explain the work clearly to the people who will use or maintain it
+- 🔹 **[Portfolio-CV](https://github.com/Nate-Mina/Portfolio-CV)** — Interactive React/TypeScript portfolio, CV, and project showcase
+- 🔹 **[PC-next](https://github.com/Nate-Mina/PC-next)** — Hardware, infrastructure, and Pure Computers tooling
+- Browse the full catalog at [github.com/Nate-Mina](https://github.com/Nate-Mina)
 
 ---
 
-## Portfolio-CV
+## Links & Connect
 
-The [Portfolio-CV](https://nate-mina.github.io/Portfolio-CV) is my primary public portfolio. It is built as an interactive React and TypeScript experience and is intended to make my work, capabilities, projects, and contact information easy to explore.
+<p>
+  <a href="https://www.linkedin.com/in/DomInNATEly">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://www.PureComp.Net">
+    <img src="https://img.shields.io/badge/Website-PureComp.Net-blue?style=for-the-badge&logo=GoogleChrome&logoColor=white" alt="Website"/>
+  </a>
+  <a href="mailto:nate@purecomp.onmicrosoft.com">
+    <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://nate-mina.github.io/Portfolio-CV">
+    <img src="https://img.shields.io/badge/Portfolio-CV-brightgreen?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://beacons.ai/p_c/aboutme">
+    <img src="https://img.shields.io/badge/All_Links-Beacons-black?style=for-the-badge&logo=beacon&logoColor=white" alt="Beacons"/>
+  </a>
+</p>
 
-- **Live site:** https://nate-mina.github.io/Portfolio-CV
-- **Portfolio / Works:** https://nate-mina.github.io/Portfolio-CV/#portfolio
-- **Case Studies:** https://nate-mina.github.io/Portfolio-CV/#cases
-- **Source repository:** https://github.com/Nate-Mina/Portfolio-CV
-- **Associated profile hub:** https://beacons.ai/p_c/aboutme
-
----
-
-## Creative & Music Work
-
-Music and technical work share the same foundation for me: composition, structure, iteration, acoustics, technology, and attention to detail.
-
-- **Music portfolio:** https://nate-mina.github.io/DomInNATEly
-- **YouTube:** https://www.youtube.com/@DomInNATEly
-- **TikTok (@dominnately):** https://www.tiktok.com/@dominnately
-- **Instagram (@dominnately):** https://www.instagram.com/dominnately
-
----
-
-## Featured repositories
-A curated selection of repositories that represent my work across portfolio hosting, tooling, AI/LLM research, and Pure Computers projects.
-
-- 🔹 Portfolio-CV — Nathaniel Mina's interactive Portfolio/link-in-bio/CV/resume  
-  (Portfolio-CV)[https://github.com/Nate-Mina/Portfolio-CV]
-
-  https://github.com/Nate-Mina/PC-next
-t
-
-(There are many more repos — visit https://github.com/Nate-Mina to explore the full list.)
-
----
-
-## How to reach me
-Best places to contact:
-- ✉️ Email: Nate@purecomp.onmicrosoft.com (primary)
-- 📞 Phone: (585) 484-1764
-- 🌐 Portfolio & contact form: https://nate-mina.github.io/Portfolio-CV
-- 🏢 Business inquiries: https://www.PureComp.Net
-## Selected Links
-
-| Platform | Profile |
+| Platform | Handle / URL |
 |---|---|
 | GitHub | [Nate-Mina](https://github.com/Nate-Mina) |
-| LinkedIn | [dominnately](https://www.linkedin.com/in/dominnately/) |
-| Website | [PureComp.Net](https://www.PureComp.Net) |
-| Beacons | [Profile Hub](https://beacons.ai/p_c/aboutme) |
+| LinkedIn | [DomInNATEly](https://www.linkedin.com/in/DomInNATEly) |
+| Business Website | [PureComp.Net](https://www.PureComp.Net) |
+| Portfolio / CV | [nate-mina.github.io/Portfolio-CV](https://nate-mina.github.io/Portfolio-CV) |
+| Music Portfolio | [nate-mina.github.io/DomInNATEly](https://nate-mina.github.io/DomInNATEly) |
+| Profile Hub | [beacons.ai/p_c/aboutme](https://beacons.ai/p_c/aboutme) |
 | YouTube | [@DomInNATEly](https://www.youtube.com/@DomInNATEly) |
-| TikTok | [@dominnately](https://www.tiktok.com/@dominnately) |
-| Instagram | [@dominnately](https://www.instagram.com/dominnately) |
-| Threads | [@dominnately](https://www.threads.net/@dominnately) |
+| TikTok | [@DomInNATEly](https://www.tiktok.com/@DomInNATEly) |
+| Instagram | [@DomInNATEly](https://www.instagram.com/@DomInNATEly) |
+| Threads | [@DomInNATEly](https://www.threads.net/@DomInNATEly) |
 | Facebook | [NateMina](https://www.facebook.com/NateMina) |
-| Reddit | [u/DomInNATEly](https://www.reddit.com/user/Dominnately) |
-| Pinterest | [DomInNATEly](https://www.pinterest.com/dominnately) |
+| Facebook Music | [@DomInNATEly](https://www.facebook.com/DomInNATEly) |
 
----
+### Contact
 
-## Contact
-
-- **Primary email:** [Nate@DomInNATEly@gmail.com](mailto:Nate@DomInNATEly@gmail.com)
-- **Alternate email:** [nate@purecomp.onmicrosoft.com](mailto:nate@purecomp.onmicrosoft.com)
-- **Alternate email:** [furtheraptitudes@gmail.com](mailto:furtheraptitudes@gmail.com)
+- **Primary email:** `nate@purecomp.onmicrosoft.com`
+- **Alternate email:** `furtheraptitudes@gmail.com`
 - **Phone:** [(585) 484-1764](tel:+15854841764)
-- **Business website:** [PureComp.Net](https://www.PureComp.Net)
+- **Portfolio & intake:** [nate-mina.github.io/Portfolio-CV](https://nate-mina.github.io/Portfolio-CV)
 
-For project inquiries, include a brief description of the goal, target environment, technical requirements, timeline, and expected outcome. That context makes it easier to determine the right starting point and provide a useful recommendation.
+For project inquiries, include a short overview of the objective, target environment, technical constraints, timeline, and expected outcome so I can scope a practical starting point.
 
 ---
 
