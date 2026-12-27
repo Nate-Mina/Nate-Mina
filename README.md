@@ -161,6 +161,25 @@ Music and technical work share the same foundation for me: composition, structur
 
 ---
 
+## Featured repositories
+A curated selection of repositories that represent my work across portfolio hosting, tooling, AI/LLM research, and Pure Computers projects.
+
+- 🔹 Portfolio-CV — Nathaniel Mina's interactive Portfolio/link-in-bio/CV/resume  
+  (Portfolio-CV)[https://github.com/Nate-Mina/Portfolio-CV]
+
+  https://github.com/Nate-Mina/PC-next
+t
+
+(There are many more repos — visit https://github.com/Nate-Mina to explore the full list.)
+
+---
+
+## How to reach me
+Best places to contact:
+- ✉️ Email: Nate@purecomp.onmicrosoft.com (primary)
+- 📞 Phone: (585) 484-1764
+- 🌐 Portfolio & contact form: https://nate-mina.github.io/Portfolio-CV
+- 🏢 Business inquiries: https://www.PureComp.Net
 ## Selected Links
 
 | Platform | Profile |
