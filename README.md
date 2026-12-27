@@ -106,9 +106,21 @@ My intellectual aperture encompasses mechanical engineering, formal mathematics,
 
 ---
 
+## Methodological Synthesis &amp; Advisory Posture
+
+Across hardware bring-up, multi-site network transitions, and applied AI instrumentation, my operating thesis treats engineering as an empirical discipline governed by observability, reversibility, and failure-mode containment. Rather than conflating model fluency with operational authority, I pair deterministic guardrails, schema-enforced routing, and physical thermal margins with explicit human sign-off at every high-consequence boundary.
+
+- **Epistemic Hygiene &amp; Verification:** Instrumenting workloads before optimization, separating hypothesis-driven R&amp;D from production SLAs, and maintaining traceable provenance across artifacts.
+- **Cross-Disciplinary Transfer:** Importing conservation laws, control-theory intuition, and institutional mechanics from mechanical engineering and governance research into software and organizational design.
+
+---
+
 ## Correspondence &amp; Digital Footprint
 
 <p>
+  <a href="https://github.com/Nate-Mina">
+    <img src="https://img.shields.io/badge/GitHub-Nate--Mina-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
+  </a>
   <a href="https://www.linkedin.com/in/DomInNATEly">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
   </a>
@@ -118,8 +130,32 @@ My intellectual aperture encompasses mechanical engineering, formal mathematics,
   <a href="https://nate-mina.github.io/Portfolio-CV">
     <img src="https://img.shields.io/badge/Portfolio-CV-brightgreen?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portfolio" />
   </a>
+  <a href="https://nate-mina.github.io/DomInNATEly">
+    <img src="https://img.shields.io/badge/Music_Portfolio-DomInNATEly-8A2BE2?style=for-the-badge&amp;logo=soundcloud&amp;logoColor=white" alt="Music Portfolio" />
+  </a>
   <a href="https://beacons.ai/p_c/aboutme">
     <img src="https://img.shields.io/badge/Beacons-black?style=for-the-badge&amp;logo=beacon&amp;logoColor=white" alt="Beacons" />
+  </a>
+  <a href="https://www.youtube.com/@DomInNATEly">
+    <img src="https://img.shields.io/badge/YouTube-@DomInNATEly-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube" />
+  </a>
+  <a href="https://www.tiktok.com/@DomInNATEly">
+    <img src="https://img.shields.io/badge/TikTok-@DomInNATEly-000000?style=for-the-badge&amp;logo=tiktok&amp;logoColor=white" alt="TikTok" />
+  </a>
+  <a href="https://www.instagram.com/@DomInNATEly">
+    <img src="https://img.shields.io/badge/Instagram-@DomInNATEly-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://www.threads.net/@DomInNATEly">
+    <img src="https://img.shields.io/badge/Threads-@DomInNATEly-000000?style=for-the-badge&amp;logo=threads&amp;logoColor=white" alt="Threads" />
+  </a>
+  <a href="https://www.facebook.com/NateMina">
+    <img src="https://img.shields.io/badge/Facebook-NateMina-1877F2?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Facebook" />
+  </a>
+  <a href="https://www.facebook.com/DomInNATEly">
+    <img src="https://img.shields.io/badge/FB_Music-@DomInNATEly-1877F2?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Facebook Music" />
+  </a>
+  <a href="mailto:nate@purecomp.onmicrosoft.com">
+    <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&amp;logo=microsoft-outlook&amp;logoColor=white" alt="Email" />
   </a>
 </p>
 
